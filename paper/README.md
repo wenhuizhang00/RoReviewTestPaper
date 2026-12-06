@@ -6,7 +6,7 @@ Its releases are the `cr-effort-v2.<N>` tags of trustmybot/research-artifacts, s
 
 ## This Copy
 
-This folder is a copy of `papers/cr-effort/cross-family/latex/` in trustmybot/research as of trustmybot/research#305 (branch `docs/cr-family-wording`, commit `c9b6a55`, on `dev` after #302 merged): the v2 paper at 10 pages of text plus acknowledgments and references, with the findings coding of the Cursor reviews and every setting in all six figures. Earlier versions were released as `cr-effort-v2.0` to `cr-effort-v2.3` in trustmybot/research-artifacts; this one is for release as `cr-effort-v2.4`, prepared in trustmybot/research-artifacts#18. The copy in trustmybot/research differs from this folder only in its README, in having no `figure-scripts/data/` (it reads the released files instead) and in leaving out the unused root-level PDFs, `figures.ts`, and `figures/fig2-cost.pdf` and `figures/fig3-cost-agreement.pdf`, older files that `main.tex` does not use.
+This folder is a copy of `papers/cr-effort/cross-family/latex/` in trustmybot/research as of trustmybot/research#305 (branch `docs/cr-family-wording`, commit `c9b6a55`, on `dev` after #302 merged): the v2 paper at 10 pages of text plus acknowledgments and references, with the findings coding of the Cursor reviews and every setting in all six figures. Earlier versions were released as `cr-effort-v2.0` to `cr-effort-v2.3` in trustmybot/research-artifacts; this one is for release as `cr-effort-v2.4`, prepared in trustmybot/research-artifacts#18. The copy in trustmybot/research differs from this folder only in its README and in having no `figure-scripts/data/` (it reads the released files instead).
 
 ## How It Relates to the v1 Paper
 
@@ -25,12 +25,10 @@ The Claude Code results follow the v1 paper, `papers/cr-effort/latex/main.tex` a
 | `main.tex` | The manuscript |
 | `references.bib` | References in BibTeX form: the v1 paper's, plus Cursor's subagent documentation and the v1 paper's preprint |
 | `latexmkrc` | latexmk settings: pdfLaTeX and BibTeX |
-| `figures/*.pdf` | The six figures, drawn by `figure-scripts/`: `fig0-reviewer-flowchart.pdf`, `fig1-error-rates.pdf`, `fig6-thinking-tokens.pdf`, `fig2-models-cost.pdf`, `fig5-models-cost-agreement.pdf` and `fig7-right-reason.pdf`. `fig4-recall-split.pdf` is a copy of the v1 paper's figure, which this paper does not include; `fig2-cost.pdf` and `fig3-cost-agreement.pdf` are older files that `main.tex` does not use |
-| `figures.ts` | Converts the v1 paper's SVG figures to PDF |
+| `figures/*.pdf` | The six figures, drawn by `figure-scripts/`: `fig0-reviewer-flowchart.pdf`, `fig1-error-rates.pdf`, `fig6-thinking-tokens.pdf`, `fig2-models-cost.pdf`, `fig5-models-cost-agreement.pdf` and `fig7-right-reason.pdf` |
 | `figure-scripts/` | Draws the six figures, prints the rows of Table 1 and of supplement Tables S27 and S28, and prints the numbers of the Cursor text, from frozen copies of their inputs in `data/` |
 | `check.ts` | Structural check of the class, citations, graphics, cross-references and internal IDs, the same as the v1 paper's |
 | `main.pdf` | The compiled paper, built locally with Tectonic (see [Build](#build)); ignored by git. The same build is `papers/cr-effort/cross-family/paper.pdf` in trustmybot/research |
-| `fig*.pdf` (root) | Older figure files that `main.tex` does not use |
 
 ## Build
 
@@ -73,7 +71,7 @@ All six figures span both columns (`figure*` at `\textwidth`) so their 11 px lab
 - Figure 5 (`fig5-models-cost-agreement.pdf`) adds a side panel that places each Cursor setting by its balanced accuracy alone, because Cursor reports no cost.
 - Figure 6 (`fig7-right-reason.pdf`) adds the eleven Cursor settings below the nine Claude Code bars, from the Cursor findings coding (`figure-scripts/data/cross-family-findings.json`). Its Claude Code bars equal the v1 paper's Figure 7; its bars are thinner, so that all twenty fit on one page.
 
-The v1 paper's recall-split figure (`figures/fig4-recall-split.pdf`) is not included; no recall test was run for the Cursor models.
+The v1 paper's recall-split figure is not included; no recall test was run for the Cursor models.
 
 `figure-scripts/inputs.ts` names the eight inputs. At `papers/cr-effort/cross-family/latex/` in trustmybot/research or research-artifacts it reads the released files under `papers/cr-effort/`; in this folder, outside both repositories, it reads the frozen copies in `figure-scripts/data/`, each byte-identical to the file the copy in trustmybot/research reads at `c9b6a55`. `labels-first-check.csv` is kept for reference and read by no script.
 

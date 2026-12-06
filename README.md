@@ -8,7 +8,7 @@ The canonical sources live in the Trust My Bot repositories; this repository hol
 
 | Path | What it is |
 |---|---|
-| [`Reviewer_effort__how_much_effort_does_an_AI_code_reviewer_need_/`](Reviewer_effort__how_much_effort_does_an_AI_code_reviewer_need_/) | **The paper.** LaTeX source (`main.tex`, `references.bib`), figures and the scripts that draw them. Copy of `papers/cr-effort/cross-family/latex/` in trustmybot/research, for release as `cr-effort-v2.4`. Its [README](Reviewer_effort__how_much_effort_does_an_AI_code_reviewer_need_/README.md) covers the build, figures, tables and checks |
+| [`paper/`](paper/) | **The paper.** LaTeX source (`main.tex`, `references.bib`), figures and the scripts that draw them. Copy of `papers/cr-effort/cross-family/latex/` in trustmybot/research, for release as `cr-effort-v2.4`. Its [README](paper/README.md) covers the build, figures, tables and checks |
 | `cr-effort-extension/` | Working area for the Cursor-subagent extension of the study (see below) |
 
 ### `cr-effort-extension/`
@@ -22,8 +22,8 @@ The canonical sources live in the Trust My Bot repositories; this repository hol
 | `rq6-cr-family-coding/` | Findings coding of the Cursor reviews: coder batches, replies, judge (`j/`) prompts, collected codes, agreement and settled codes |
 | `vault-assembly/assemble.ts` | Assembles the Cursor runs and their agent transcripts into a research-vault checkout |
 | `paper-tools/` | One-off paper tools: `plain-words.mjs` (plain-wording pass over `main.tex`) and an earlier `figures/` pipeline |
-| `cr-family-vault.bundle` | Git bundle of research-vault branch `cr-family` |
-| `backups/` | Dated snapshots of `main.tex`, figures and the paper folder taken before each sync or rewrite. Kept for reference only; nothing reads them |
+
+Raw vault data, such as git bundles of research-vault branches, stays out of this repository (`*.bundle` is ignored); push it to research-vault instead.
 
 ## Getting Started
 
@@ -39,16 +39,16 @@ or, in an existing clone:
 git submodule update --init --recursive
 ```
 
-To build the paper, from the paper folder:
+To build the paper:
 
 ```
-cd Reviewer_effort__how_much_effort_does_an_AI_code_reviewer_need_
+cd paper
 latexmk main.tex        # TeX Live
 tectonic main.tex       # or Tectonic
 node check.ts           # structural check of citations, figures and references
 ```
 
-Regenerating the figures needs Node.js 24 and macOS; see the paper folder's README.
+Regenerating the figures needs Node.js 24 and macOS; see [`paper/README.md`](paper/README.md).
 
 ## Related
 
