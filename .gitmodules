@@ -1,0 +1,13 @@
+[submodule "cr-effort-extension/research"]
+	path = cr-effort-extension/research
+	url = https://github.com/trustmybot/research.git
+[submodule "cr-effort-extension/research-artifacts"]
+	path = cr-effort-extension/research-artifacts
+	url = https://github.com/trustmybot/research-artifacts.git
+[submodule "cr-effort-extension/pr/research-artifacts"]
+	path = cr-effort-extension/pr/research-artifacts
+	url = https://github.com/wenhuizhang/research-artifacts.git
+	branch = subagent-reviewers
+[submodule "cr-effort-extension/research-vault"]
+	path = cr-effort-extension/research-vault
+	url = https://github.com/trustmybot/research-vault.git
