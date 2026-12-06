@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="666" viewBox="0 0 1000 666" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">False Success, False Alarm and Youden's J by Reviewer Setting</title>
+<desc id="d">Dot plot, one row per setting. Opus 5.5, low: false success 37 of 55, false alarm 2 of 35, ΔJ −.200 [−.345, −.047]; Opus 5.5, medium: false success 26 of 55, false alarm 2 of 35, ΔJ reference; Opus 5.5, high: false success 25 of 55, false alarm 2 of 35, ΔJ .018 [−.105, .141]; Sonnet 5.5, low: false success 36 of 55, false alarm 2 of 35, ΔJ −.182 [−.346, −.008]; Sonnet 5.5, medium: false success 33 of 55, false alarm 3 of 35, ΔJ −.156 [−.312, −.005]; Sonnet 5.5, high: false success 27 of 55, false alarm 3 of 35, ΔJ −.047 [−.229, .132]; Haiku 5.5, low: false success 43 of 55, false alarm 2 of 35, ΔJ −.309 [−.492, −.110]; Haiku 5.5, medium: false success 35 of 55, false alarm 7 of 35, ΔJ −.306 [−.508, −.108]; Haiku 5.5, high: false success 28 of 55, false alarm 4 of 35, ΔJ −.094 [−.285, .094]; Claude Sonnet 5.5, high: false success 30 of 55, false alarm 3 of 35, ΔJ −.101 [−.272, .067]; Claude Opus 5.5, max: false success 23 of 55, false alarm 2 of 35, ΔJ .055 [−.113, .221]; GPT-5.6 Sol, medium: false success 16 of 55, false alarm 12 of 35, ΔJ −.104 [−.306, .096]; GPT-5.6 Terra, medium: false success 20 of 55, false alarm 11 of 35, ΔJ −.148 [−.370, .067]; GPT-5.6 Luna, medium: false success 22 of 55, false alarm 14 of 35, ΔJ −.270 [−.492, −.041]; GPT-5.5, medium: false success 21 of 55, false alarm 14 of 35, ΔJ −.252 [−.471, −.026]; Gemini 4 Neon, high: false success 6 of 55, false alarm 10 of 35, ΔJ .135 [−.076, .333]; Gemini 4 Carbon, medium: false success 9 of 55, false alarm 12 of 35, ΔJ .023 [−.186, .227]; Kimi K3, high: false success 30 of 55, false alarm 6 of 35, ΔJ −.187 [−.398, .023]; MUSE Wonder 1.0, high: false success 26 of 55, false alarm 6 of 35, ΔJ −.114 [−.305, .063]; Composer 2.5, fast: false success 45 of 55, false alarm 3 of 35, ΔJ −.374 [−.557, −.183].</desc>
+<rect width="1000" height="666" fill="#fcfcfb"/>
+<rect x="24" y="172.5" width="952" height="21" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="24" y="214.5" width="952" height="21" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="365.0" y="220.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<rect x="495.9" y="220.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<rect x="841.8" y="220.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<rect x="352.6" y="241.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<rect x="502.4" y="241.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<rect x="847.6" y="241.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<rect x="24" y="256.5" width="952" height="21" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="328.0" y="262.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<rect x="502.4" y="262.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<rect x="871.8" y="262.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<rect x="24" y="298.5" width="952" height="21" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="24" y="387.5" width="952" height="21" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="24" y="429.5" width="952" height="21" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="24" y="471.5" width="952" height="21" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="24" y="513.5" width="952" height="21" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="24" y="555.5" width="952" height="21" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="240.0" y="638.5" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="24.0" y="30.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="600">False Success, False Alarm and Youden's J by Reviewer Setting</text>
+<text x="24.0" y="50.0" font-size="12" fill="#52514e" text-anchor="start">Lower rates are better; for ΔJ, right of the dashed line is better than Opus 5.5 at medium. Whiskers: 95% Wilson intervals for rates, 95% MOVER intervals for ΔJ.</text>
+<text x="24.0" y="146.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">Main study, Claude Code</text>
+<text x="24.0" y="361.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">Extension, Cursor subagents</text>
+<text x="222.0" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">False Success</text>
+<text x="222.0" y="110.0" font-size="12" fill="#52514e" text-anchor="start">Wrong patches accepted (n = 55)</text>
+<line x1="222.0" y1="124.0" x2="222.0" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="222.0" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">0%</text>
+<line x1="267.2" y1="124.0" x2="267.2" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="267.2" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">20%</text>
+<line x1="312.4" y1="124.0" x2="312.4" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="312.4" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">40%</text>
+<line x1="357.6" y1="124.0" x2="357.6" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="357.6" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">60%</text>
+<line x1="402.8" y1="124.0" x2="402.8" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="402.8" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">80%</text>
+<line x1="448.0" y1="124.0" x2="448.0" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="448.0" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">100%</text>
+<text x="488.0" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">False Alarm</text>
+<text x="488.0" y="110.0" font-size="12" fill="#52514e" text-anchor="start">Correct patches rejected (n = 35)</text>
+<line x1="488.0" y1="124.0" x2="488.0" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="488.0" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">0%</text>
+<line x1="533.2" y1="124.0" x2="533.2" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="533.2" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">20%</text>
+<line x1="578.4" y1="124.0" x2="578.4" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="578.4" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">40%</text>
+<line x1="623.6" y1="124.0" x2="623.6" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="623.6" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">60%</text>
+<line x1="668.8" y1="124.0" x2="668.8" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="668.8" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">80%</text>
+<line x1="714.0" y1="124.0" x2="714.0" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="714.0" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">100%</text>
+<text x="754.0" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">ΔJ vs Opus 5.5, Medium</text>
+<text x="754.0" y="110.0" font-size="12" fill="#52514e" text-anchor="start">Difference in Youden's J, paired</text>
+<line x1="754.0" y1="124.0" x2="754.0" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="754.0" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">−0.6</text>
+<line x1="798.4" y1="124.0" x2="798.4" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="798.4" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">−0.4</text>
+<line x1="842.8" y1="124.0" x2="842.8" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="842.8" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">−0.2</text>
+<line x1="887.2" y1="124.0" x2="887.2" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="887.2" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">0.0</text>
+<line x1="931.6" y1="124.0" x2="931.6" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="931.6" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">+0.2</text>
+<line x1="976.0" y1="124.0" x2="976.0" y2="603.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="976.0" y="620.5" font-size="12" fill="#52514e" text-anchor="middle">+0.4</text>
+<line x1="887.2" y1="124" x2="887.2" y2="603.5" stroke="#52514e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="206.0" y="166.5" font-size="13" fill="#0b0b0b" text-anchor="end">Opus 5.5, low</text>
+<line x1="344.3" y1="162.0" x2="398.7" y2="162.0" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<circle cx="374.1" cy="162.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="491.6" y1="162.0" x2="530.0" y2="162.0" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<circle cx="500.9" cy="162.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="810.6" y1="162.0" x2="876.8" y2="162.0" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<circle cx="842.8" cy="162.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="187.5" font-size="13" fill="#0b0b0b" text-anchor="end">Opus 5.5, medium</text>
+<line x1="300.4" y1="183.0" x2="358.1" y2="183.0" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<circle cx="328.9" cy="183.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="491.6" y1="183.0" x2="530.0" y2="183.0" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<circle cx="500.9" cy="183.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="895.2" y="187.0" font-size="12" fill="#52514e" text-anchor="start">reference</text>
+<text x="206.0" y="208.5" font-size="13" fill="#0b0b0b" text-anchor="end">Opus 5.5, high</text>
+<line x1="296.6" y1="204.0" x2="354.2" y2="204.0" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<circle cx="324.8" cy="204.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="491.6" y1="204.0" x2="530.0" y2="204.0" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<circle cx="500.9" cy="204.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="863.9" y1="204.0" x2="918.5" y2="204.0" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<circle cx="891.2" cy="204.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="229.5" font-size="13" fill="#0b0b0b" text-anchor="end">Sonnet 5.5, low</text>
+<line x1="340.2" y1="225.0" x2="395.1" y2="225.0" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<line x1="491.6" y1="225.0" x2="530.0" y2="225.0" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<line x1="810.4" y1="225.0" x2="885.4" y2="225.0" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<text x="206.0" y="250.5" font-size="13" fill="#0b0b0b" text-anchor="end">Sonnet 5.5, medium</text>
+<line x1="327.8" y1="246.0" x2="384.5" y2="246.0" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<line x1="494.8" y1="246.0" x2="538.6" y2="246.0" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<line x1="817.9" y1="246.0" x2="886.1" y2="246.0" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<text x="206.0" y="271.5" font-size="13" fill="#0b0b0b" text-anchor="end">Sonnet 5.5, high</text>
+<line x1="304.3" y1="267.0" x2="361.9" y2="267.0" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<line x1="494.8" y1="267.0" x2="538.6" y2="267.0" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<line x1="836.4" y1="267.0" x2="916.5" y2="267.0" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<text x="206.0" y="292.5" font-size="13" fill="#0b0b0b" text-anchor="end">Haiku 5.5, low</text>
+<line x1="370.3" y1="288.0" x2="418.8" y2="288.0" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M398.7,281.5 L404.7,292.5 L392.7,292.5 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="491.6" y1="288.0" x2="530.0" y2="288.0" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M500.9,281.5 L506.9,292.5 L494.9,292.5 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="778.0" y1="288.0" x2="862.8" y2="288.0" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M818.6,281.5 L824.6,292.5 L812.6,292.5 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="313.5" font-size="13" fill="#0b0b0b" text-anchor="end">Haiku 5.5, medium</text>
+<line x1="335.9" y1="309.0" x2="391.7" y2="309.0" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M365.7,302.5 L371.7,313.5 L359.7,313.5 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="510.6" y1="309.0" x2="569.1" y2="309.0" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M533.2,302.5 L539.2,313.5 L527.2,313.5 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="774.4" y1="309.0" x2="863.2" y2="309.0" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M819.3,302.5 L825.3,313.5 L813.3,313.5 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="334.5" font-size="13" fill="#0b0b0b" text-anchor="end">Haiku 5.5, high</text>
+<line x1="308.1" y1="330.0" x2="365.7" y2="330.0" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M337.0,323.5 L343.0,334.5 L331.0,334.5 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="498.2" y1="330.0" x2="546.8" y2="330.0" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M513.8,323.5 L519.8,334.5 L507.8,334.5 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="823.9" y1="330.0" x2="908.1" y2="330.0" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M866.3,323.5 L872.3,334.5 L860.3,334.5 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="381.5" font-size="13" fill="#0b0b0b" text-anchor="end">Claude Sonnet 5.5, high</text>
+<line x1="315.8" y1="377.0" x2="373.4" y2="377.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M345.2,370.5 L351.2,377.0 L345.2,383.5 L339.2,377.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="494.8" y1="377.0" x2="538.6" y2="377.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M507.4,370.5 L513.4,377.0 L507.4,383.5 L501.4,377.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="826.8" y1="377.0" x2="902.1" y2="377.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M864.8,370.5 L870.8,377.0 L864.8,383.5 L858.8,377.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="402.5" font-size="13" fill="#0b0b0b" text-anchor="end">Claude Opus 5.5, max</text>
+<line x1="289.1" y1="398.0" x2="346.3" y2="398.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M316.5,391.5 L322.5,398.0 L316.5,404.5 L310.5,398.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="491.6" y1="398.0" x2="530.0" y2="398.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M500.9,391.5 L506.9,398.0 L500.9,404.5 L494.9,398.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="862.1" y1="398.0" x2="936.3" y2="398.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M899.4,391.5 L905.4,398.0 L899.4,404.5 L893.4,398.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="423.5" font-size="13" fill="#0b0b0b" text-anchor="end">GPT-5.6 Sol, medium</text>
+<line x1="264.5" y1="419.0" x2="317.1" y2="419.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M287.8,412.5 L293.8,419.0 L287.8,425.5 L281.8,419.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="535.0" y1="419.0" x2="602.8" y2="419.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M565.5,412.5 L571.5,419.0 L565.5,425.5 L559.5,419.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="819.3" y1="419.0" x2="908.5" y2="419.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M864.1,412.5 L870.1,419.0 L864.1,425.5 L858.1,419.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="444.5" font-size="13" fill="#0b0b0b" text-anchor="end">GPT-5.6 Terra, medium</text>
+<line x1="278.3" y1="440.0" x2="334.1" y2="440.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M304.3,433.5 L310.3,440.0 L304.3,446.5 L298.3,440.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="530.0" y1="440.0" x2="596.5" y2="440.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M559.0,433.5 L565.0,440.0 L559.0,446.5 L553.0,440.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="805.1" y1="440.0" x2="902.1" y2="440.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M854.3,433.5 L860.3,440.0 L854.3,446.5 L848.3,440.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="465.5" font-size="13" fill="#0b0b0b" text-anchor="end">GPT-5.6 Luna, medium</text>
+<line x1="285.5" y1="461.0" x2="342.2" y2="461.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M312.4,454.5 L318.4,461.0 L312.4,467.5 L306.4,461.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="545.9" y1="461.0" x2="615.5" y2="461.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M578.4,454.5 L584.4,461.0 L578.4,467.5 L572.4,461.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="778.0" y1="461.0" x2="878.1" y2="461.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M827.3,454.5 L833.3,461.0 L827.3,467.5 L821.3,461.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="486.5" font-size="13" fill="#0b0b0b" text-anchor="end">GPT-5.5, medium</text>
+<line x1="281.9" y1="482.0" x2="338.2" y2="482.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M308.3,475.5 L314.3,482.0 L308.3,488.5 L302.3,482.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="545.9" y1="482.0" x2="615.5" y2="482.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M578.4,475.5 L584.4,482.0 L578.4,488.5 L572.4,482.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="782.6" y1="482.0" x2="881.4" y2="482.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M831.3,475.5 L837.3,482.0 L831.3,488.5 L825.3,482.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="507.5" font-size="13" fill="#0b0b0b" text-anchor="end">Gemini 4 Neon, high</text>
+<line x1="233.5" y1="503.0" x2="271.3" y2="503.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M246.6,496.5 L252.6,503.0 L246.6,509.5 L240.6,503.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="524.8" y1="503.0" x2="589.9" y2="503.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M552.6,496.5 L558.6,503.0 L552.6,509.5 L546.6,503.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="870.3" y1="503.0" x2="961.1" y2="503.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M917.2,496.5 L923.2,503.0 L917.2,509.5 L911.2,503.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="528.5" font-size="13" fill="#0b0b0b" text-anchor="end">Gemini 4 Carbon, medium</text>
+<line x1="242.1" y1="524.0" x2="286.0" y2="524.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M259.1,517.5 L265.1,524.0 L259.1,530.5 L253.1,524.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="535.0" y1="524.0" x2="602.8" y2="524.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M565.5,517.5 L571.5,524.0 L565.5,530.5 L559.5,524.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="845.9" y1="524.0" x2="937.6" y2="524.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M892.3,517.5 L898.3,524.0 L892.3,530.5 L886.3,524.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="549.5" font-size="13" fill="#0b0b0b" text-anchor="end">Kimi K3, high</text>
+<line x1="315.8" y1="545.0" x2="373.4" y2="545.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M345.2,538.5 L351.2,545.0 L345.2,551.5 L339.2,545.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="506.3" y1="545.0" x2="561.9" y2="545.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M526.6,538.5 L532.6,545.0 L526.6,551.5 L520.6,545.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="798.8" y1="545.0" x2="892.3" y2="545.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M845.7,538.5 L851.7,545.0 L845.7,551.5 L839.7,545.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="570.5" font-size="13" fill="#0b0b0b" text-anchor="end">MUSE Wonder 1.0, high</text>
+<line x1="300.4" y1="566.0" x2="358.1" y2="566.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M328.9,559.5 L334.9,566.0 L328.9,572.5 L322.9,566.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="506.3" y1="566.0" x2="561.9" y2="566.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M526.6,559.5 L532.6,566.0 L526.6,572.5 L520.6,566.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="819.5" y1="566.0" x2="901.2" y2="566.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M861.9,559.5 L867.9,566.0 L861.9,572.5 L855.9,566.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="206.0" y="591.5" font-size="13" fill="#0b0b0b" text-anchor="end">Composer 2.5, fast</text>
+<line x1="379.5" y1="587.0" x2="424.9" y2="587.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M406.9,580.5 L412.9,587.0 L406.9,593.5 L400.9,587.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="494.8" y1="587.0" x2="538.6" y2="587.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M507.4,580.5 L513.4,587.0 L507.4,593.5 L501.4,587.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="763.5" y1="587.0" x2="846.6" y2="587.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+<path d="M804.2,580.5 L810.2,587.0 L804.2,593.5 L798.2,587.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="30.0" cy="643.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="647.5" font-size="13" fill="#0b0b0b" text-anchor="start">Opus 5.5 (preregistered)</text>
+<text x="257.0" y="647.5" font-size="13" fill="#0b0b0b" text-anchor="start">Sonnet 5.5 (exploratory)</text>
+<path d="M460.0,637.0 L466.0,648.0 L454.0,648.0 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="472.0" y="647.5" font-size="13" fill="#0b0b0b" text-anchor="start">Haiku 5.5 (exploratory)</text>
+<path d="M675.0,637.0 L681.0,643.5 L675.0,650.0 L669.0,643.5 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="687.0" y="647.5" font-size="13" fill="#0b0b0b" text-anchor="start">Extension setting (exploratory)</text>
+</svg>

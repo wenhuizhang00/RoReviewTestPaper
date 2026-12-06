@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="396" viewBox="0 0 900 396" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Mean Cost Versus Balanced Agreement by Reviewer Setting</title>
+<desc id="d">Opus 5.5 low: 0.635 at $0.0441; Opus 5.5 medium: 0.735 at $0.0946; Opus 5.5 high: 0.744 at $0.1202; Sonnet 5.5 low: 0.644 at $0.0232; Sonnet 5.5 medium: 0.657 at $0.0272; Sonnet 5.5 high: 0.712 at $0.0470; Haiku 5.5 low: 0.581 at $0.0023; Haiku 5.5 medium: 0.582 at $0.0037; Haiku 5.5 high: 0.688 at $0.0078; Gemini 4 Neon, high (extension): 0.803, no cost reported; Claude Opus 5.5, max (extension): 0.762, no cost reported; Gemini 4 Carbon, medium (extension): 0.747, no cost reported; Claude Sonnet 5.5, high (extension): 0.684, no cost reported; GPT-5.6 Sol, medium (extension): 0.683, no cost reported; MUSE Wonder 1.0, high (extension): 0.678, no cost reported; GPT-5.6 Terra, medium (extension): 0.661, no cost reported; Kimi K3, high (extension): 0.642, no cost reported; GPT-5.5, medium (extension): 0.609, no cost reported; GPT-5.6 Luna, medium (extension): 0.600, no cost reported; Composer 2.5, fast (extension): 0.548, no cost reported</desc>
+<rect width="900" height="396" fill="#fcfcfb"/>
+<text x="24.0" y="30.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">Mean Cost Versus Balanced Agreement by Reviewer Setting</text>
+<text x="24.0" y="48.0" font-size="12" fill="#52514e" text-anchor="start">Balanced agreement = mean of (1 - false success) and (1 - false alarm). Higher and further left is better. Log cost scale.</text>
+<line x1="80.0" y1="86.0" x2="80.0" y2="316.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="334.0" font-size="11" fill="#52514e" text-anchor="middle">$0.001</text>
+<line x1="152.0" y1="86.0" x2="152.0" y2="316.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="152.0" y="334.0" font-size="11" fill="#52514e" text-anchor="middle">$0.002</text>
+<line x1="247.1" y1="86.0" x2="247.1" y2="316.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="247.1" y="334.0" font-size="11" fill="#52514e" text-anchor="middle">$0.005</text>
+<line x1="319.0" y1="86.0" x2="319.0" y2="316.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="319.0" y="334.0" font-size="11" fill="#52514e" text-anchor="middle">$0.01</text>
+<line x1="391.0" y1="86.0" x2="391.0" y2="316.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="391.0" y="334.0" font-size="11" fill="#52514e" text-anchor="middle">$0.02</text>
+<line x1="486.1" y1="86.0" x2="486.1" y2="316.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="486.1" y="334.0" font-size="11" fill="#52514e" text-anchor="middle">$0.05</text>
+<line x1="558.0" y1="86.0" x2="558.0" y2="316.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="558.0" y="334.0" font-size="11" fill="#52514e" text-anchor="middle">$0.1</text>
+<line x1="630.0" y1="86.0" x2="630.0" y2="316.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="630.0" y="334.0" font-size="11" fill="#52514e" text-anchor="middle">$0.2</text>
+<line x1="80.0" y1="316.0" x2="630.0" y2="316.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="74.0" y="320.0" font-size="11" fill="#52514e" text-anchor="end">0.45</text>
+<line x1="662.0" y1="316.0" x2="876.0" y2="316.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<line x1="80.0" y1="287.3" x2="630.0" y2="287.3" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="74.0" y="291.3" font-size="11" fill="#52514e" text-anchor="end">0.50</text>
+<line x1="662.0" y1="287.3" x2="876.0" y2="287.3" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<line x1="80.0" y1="258.5" x2="630.0" y2="258.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="74.0" y="262.5" font-size="11" fill="#52514e" text-anchor="end">0.55</text>
+<line x1="662.0" y1="258.5" x2="876.0" y2="258.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<line x1="80.0" y1="229.8" x2="630.0" y2="229.8" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="74.0" y="233.8" font-size="11" fill="#52514e" text-anchor="end">0.60</text>
+<line x1="662.0" y1="229.8" x2="876.0" y2="229.8" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<line x1="80.0" y1="201.0" x2="630.0" y2="201.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="74.0" y="205.0" font-size="11" fill="#52514e" text-anchor="end">0.65</text>
+<line x1="662.0" y1="201.0" x2="876.0" y2="201.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<line x1="80.0" y1="172.3" x2="630.0" y2="172.3" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="74.0" y="176.3" font-size="11" fill="#52514e" text-anchor="end">0.70</text>
+<line x1="662.0" y1="172.3" x2="876.0" y2="172.3" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<line x1="80.0" y1="143.5" x2="630.0" y2="143.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="74.0" y="147.5" font-size="11" fill="#52514e" text-anchor="end">0.75</text>
+<line x1="662.0" y1="143.5" x2="876.0" y2="143.5" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<line x1="80.0" y1="114.7" x2="630.0" y2="114.7" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="74.0" y="118.7" font-size="11" fill="#52514e" text-anchor="end">0.80</text>
+<line x1="662.0" y1="114.7" x2="876.0" y2="114.7" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<line x1="80.0" y1="86.0" x2="630.0" y2="86.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="74.0" y="90.0" font-size="11" fill="#52514e" text-anchor="end">0.85</text>
+<line x1="662.0" y1="86.0" x2="876.0" y2="86.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="0" y="0" transform="translate(34 201.0) rotate(-90)" font-size="11" fill="#52514e" text-anchor="middle">Balanced Agreement</text>
+<text x="355.0" y="352.0" font-size="11" fill="#52514e" text-anchor="middle">Mean Cost per Review (USD, List Price)</text>
+<polyline points="473.1,209.6 552.3,152.1 577.1,147.0" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7"/>
+<line x1="473.1" y1="258.2" x2="473.1" y2="170.0" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+<line x1="552.3" y1="204.7" x2="552.3" y2="113.9" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+<line x1="577.1" y1="199.6" x2="577.1" y2="109.3" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+<circle cx="473.1" cy="209.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="482.1" y="225.6" font-size="11" fill="#0b0b0b" text-anchor="start">low 0.635</text>
+<circle cx="552.3" cy="152.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="546.3" y="142.1" font-size="11" fill="#0b0b0b" text-anchor="end">medium 0.735</text>
+<circle cx="577.1" cy="147.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="586.1" y="163.0" font-size="11" fill="#0b0b0b" text-anchor="start">high 0.744</text>
+<polyline points="406.4,204.4 422.9,197.0 479.7,165.4" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7"/>
+<line x1="406.4" y1="253.3" x2="406.4" y2="164.5" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+<line x1="422.9" y1="249.3" x2="422.9" y2="155.6" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+<line x1="479.7" y1="219.7" x2="479.7" y2="125.7" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+<rect x="401.4" y="199.4" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="397.4" y="196.4" font-size="11" fill="#0b0b0b" text-anchor="end">low 0.644</text>
+<rect x="417.9" y="192.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="413.9" y="213.0" font-size="11" fill="#0b0b0b" text-anchor="end">medium 0.657</text>
+<rect x="474.7" y="160.4" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="479.7" y="153.4" font-size="11" fill="#0b0b0b" text-anchor="middle">high 0.712</text>
+<polyline points="166.5,240.7 215.8,240.1 293.2,179.2" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.7"/>
+<line x1="166.5" y1="285.8" x2="166.5" y2="203.0" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+<line x1="215.8" y1="296.4" x2="215.8" y2="192.7" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+<line x1="293.2" y1="234.4" x2="293.2" y2="137.2" stroke="#1baf7a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+<path d="M166.5,234.2 L172.5,245.2 L160.5,245.2 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="157.5" y="256.7" font-size="11" fill="#0b0b0b" text-anchor="end">low 0.581</text>
+<path d="M215.8,233.6 L221.8,244.6 L209.8,244.6 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="224.8" y="256.1" font-size="11" fill="#0b0b0b" text-anchor="start">medium 0.582</text>
+<path d="M293.2,172.7 L299.2,183.7 L287.2,183.7 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="284.2" y="171.2" font-size="11" fill="#0b0b0b" text-anchor="end">high 0.688</text>
+<text x="662.0" y="62.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="600">Extension (Cursor)</text>
+<text x="662.0" y="76.0" font-size="11" fill="#52514e" text-anchor="start">No cost reported</text>
+<line x1="666.0" y1="113.0" x2="680.0" y2="113.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.0" y1="113.0" x2="706.0" y2="113.0" stroke="#52514e" stroke-width="0.75" stroke-linecap="round" stroke-opacity="0.6"/>
+<path d="M714.0,108.0 L718.5,113.0 L714.0,118.0 L709.5,113.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="723.0" y="117.0" font-size="11" fill="#0b0b0b" text-anchor="start">Gemini 4 Neon high 0.803</text>
+<line x1="666.0" y1="136.6" x2="680.0" y2="136.6" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.0" y1="136.6" x2="706.0" y2="136.6" stroke="#52514e" stroke-width="0.75" stroke-linecap="round" stroke-opacity="0.6"/>
+<path d="M714.0,131.6 L718.5,136.6 L714.0,141.6 L709.5,136.6 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="723.0" y="140.6" font-size="11" fill="#0b0b0b" text-anchor="start">Opus 5.5 max 0.762</text>
+<line x1="666.0" y1="145.2" x2="680.0" y2="145.2" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.0" y1="145.2" x2="706.0" y2="149.6" stroke="#52514e" stroke-width="0.75" stroke-linecap="round" stroke-opacity="0.6"/>
+<path d="M714.0,144.6 L718.5,149.6 L714.0,154.6 L709.5,149.6 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="723.0" y="153.6" font-size="11" fill="#0b0b0b" text-anchor="start">Gemini 4 Carbon medium 0.747</text>
+<line x1="666.0" y1="181.4" x2="680.0" y2="181.4" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.0" y1="181.4" x2="706.0" y2="181.4" stroke="#52514e" stroke-width="0.75" stroke-linecap="round" stroke-opacity="0.6"/>
+<path d="M714.0,176.4 L718.5,181.4 L714.0,186.4 L709.5,181.4 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="723.0" y="185.4" font-size="11" fill="#0b0b0b" text-anchor="start">Sonnet 5.5 high 0.684</text>
+<line x1="666.0" y1="182.0" x2="680.0" y2="182.0" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.0" y1="182.0" x2="706.0" y2="194.4" stroke="#52514e" stroke-width="0.75" stroke-linecap="round" stroke-opacity="0.6"/>
+<path d="M714.0,189.4 L718.5,194.4 L714.0,199.4 L709.5,194.4 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="723.0" y="198.4" font-size="11" fill="#0b0b0b" text-anchor="start">GPT-5.6 Sol medium 0.683</text>
+<line x1="666.0" y1="184.9" x2="680.0" y2="184.9" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.0" y1="184.9" x2="706.0" y2="207.4" stroke="#52514e" stroke-width="0.75" stroke-linecap="round" stroke-opacity="0.6"/>
+<path d="M714.0,202.4 L718.5,207.4 L714.0,212.4 L709.5,207.4 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="723.0" y="211.4" font-size="11" fill="#0b0b0b" text-anchor="start">MUSE Wonder 1.0 high 0.678</text>
+<line x1="666.0" y1="194.7" x2="680.0" y2="194.7" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.0" y1="194.7" x2="706.0" y2="220.4" stroke="#52514e" stroke-width="0.75" stroke-linecap="round" stroke-opacity="0.6"/>
+<path d="M714.0,215.4 L718.5,220.4 L714.0,225.4 L709.5,220.4 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="723.0" y="224.4" font-size="11" fill="#0b0b0b" text-anchor="start">GPT-5.6 Terra medium 0.661</text>
+<line x1="666.0" y1="205.6" x2="680.0" y2="205.6" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.0" y1="205.6" x2="706.0" y2="233.4" stroke="#52514e" stroke-width="0.75" stroke-linecap="round" stroke-opacity="0.6"/>
+<path d="M714.0,228.4 L718.5,233.4 L714.0,238.4 L709.5,233.4 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="723.0" y="237.4" font-size="11" fill="#0b0b0b" text-anchor="start">Kimi K3 high 0.642</text>
+<line x1="666.0" y1="224.6" x2="680.0" y2="224.6" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.0" y1="224.6" x2="706.0" y2="246.4" stroke="#52514e" stroke-width="0.75" stroke-linecap="round" stroke-opacity="0.6"/>
+<path d="M714.0,241.4 L718.5,246.4 L714.0,251.4 L709.5,246.4 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="723.0" y="250.4" font-size="11" fill="#0b0b0b" text-anchor="start">GPT-5.5 medium 0.609</text>
+<line x1="666.0" y1="229.8" x2="680.0" y2="229.8" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.0" y1="229.8" x2="706.0" y2="259.4" stroke="#52514e" stroke-width="0.75" stroke-linecap="round" stroke-opacity="0.6"/>
+<path d="M714.0,254.4 L718.5,259.4 L714.0,264.4 L709.5,259.4 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="723.0" y="263.4" font-size="11" fill="#0b0b0b" text-anchor="start">GPT-5.6 Luna medium 0.600</text>
+<line x1="666.0" y1="259.6" x2="680.0" y2="259.6" stroke="#7a5bc8" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.0" y1="259.6" x2="706.0" y2="272.4" stroke="#52514e" stroke-width="0.75" stroke-linecap="round" stroke-opacity="0.6"/>
+<path d="M714.0,267.4 L718.5,272.4 L714.0,277.4 L709.5,272.4 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="723.0" y="276.4" font-size="11" fill="#0b0b0b" text-anchor="start">Composer 2.5 fast 0.548</text>
+<circle cx="30.0" cy="374.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="378.0" font-size="12" fill="#0b0b0b" text-anchor="start">Opus 5.5 (preregistered)</text>
+<rect x="200.0" y="369.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="217.0" y="378.0" font-size="12" fill="#0b0b0b" text-anchor="start">Sonnet 5.5 (exploratory)</text>
+<path d="M380.0,367.5 L386.0,378.5 L374.0,378.5 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="392.0" y="378.0" font-size="12" fill="#0b0b0b" text-anchor="start">Haiku 5.5 (exploratory)</text>
+<path d="M555.0,367.5 L561.0,374.0 L555.0,380.5 L549.0,374.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="567.0" y="378.0" font-size="12" fill="#0b0b0b" text-anchor="start">Extension setting (exploratory)</text>
+<text x="876.0" y="378.0" font-size="11" fill="#52514e" text-anchor="end">Whiskers: 95% CI</text>
+</svg>

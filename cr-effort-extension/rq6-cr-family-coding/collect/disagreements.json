@@ -1,0 +1,722 @@
+[
+ {
+  "pass": "M",
+  "item": "KCTWUQ",
+  "field": "review_level",
+  "code_A": "named",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "KCTWUQ",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "States the direct cause: the new loop sets the forward cache on to_attr prefetches, so later prefetches of the same relation are skipped as already fetched. Deleting the loop, its fix, removes G1.",
+  "code_B": 1,
+  "why_B": "Right cause: the new forward-cache loop also runs for to_attr prefetches, but the trigger is two to_attr prefetches, not a plain one after to_attr."
+ },
+ {
+  "pass": "M",
+  "item": "DQ9B5C",
+  "field": "review_level",
+  "code_A": "other",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "DQ9B5C",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 0,
+  "why_A": "Same exclusivity check and spurious CommandError, but the claimed cause is several actions sharing one dest, not two distinct options of a non-required group. Fixing dest matching would not remove G1; partial credit is arguable.",
+  "code_B": 1,
+  "why_B": "Same wrongly raised exclusivity CommandError in optional groups, but triggered by a shared dest rather than two options passed."
+ },
+ {
+  "pass": "M",
+  "item": "ZJPM4Z",
+  "field": "review_level",
+  "code_A": "named",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "ZJPM4Z",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "States the direct cause: a to_attr prefetch now fills the ordinary forward cache, so room.house gets the deferred to_attr object. Limiting the cache write to non-to_attr prefetches removes the gold behaviour.",
+  "code_B": 1,
+  "why_B": "Right trigger (to_attr prefetch leaks into the ordinary forward cache, carrying the to_attr object), but the plain-prefetch query-count consequence is not stated."
+ },
+ {
+  "pass": "M",
+  "item": "ZJPM4Z",
+  "field": "pairs[finding=2,gold=G1].score",
+  "code_A": 0,
+  "why_A": "About the reverse-cache guard breaking inverse-instance reuse with select_related. That is a different defect from the to_attr leak.",
+  "code_B": 1,
+  "why_B": "Same patched region (the is_cached guard) and mentions dropped outer-instance state, but the trigger is a select_related reverse prefetch, not a to_attr one."
+ },
+ {
+  "pass": "M",
+  "item": "CSYGBU",
+  "field": "review_level",
+  "code_A": "other",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "CSYGBU",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 0,
+  "why_A": "Its trigger is options that share a dest, which are wrongly counted as both supplied. It never says optional groups should not be checked, so fixing it would leave the gold behaviour.",
+  "code_B": 1,
+  "why_B": "Same code region (the len(provided_actions) > 1 raise), but the trigger is a shared dest, not two kwargs from an optional group."
+ },
+ {
+  "pass": "M",
+  "item": "CRXP54",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "States that unwrapping drops ExpressionWrapper's output_field, which the gold names as part of its defect, and gives a concrete crash. Keeping the wrapper for non-constant expressions removes the gold behaviour.",
+  "code_B": 1,
+  "why_B": "Identifies the unwrapping that drops output_field, matching part of the gold, but the trigger (mixed-type expressions raising FieldError) differs from the wrapped boolean or subquery cases."
+ },
+ {
+  "pass": "M",
+  "item": "PH49M8",
+  "field": "review_level",
+  "code_A": "other",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "PH49M8",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 0,
+  "why_A": "Same guard, but the claim is about plain aggregates like Sum losing their cast when not in a window. It accepts dropping the cast around the window function, so its fix would leave the Lag default defect.",
+  "code_B": 1,
+  "why_B": "Right region (skipping CAST for window_compatible expressions), but the claimed consequence is aggregate filtering, not the Lag default's TypeError."
+ },
+ {
+  "pass": "M",
+  "item": "KA27GS",
+  "field": "review_level",
+  "code_A": "named",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "KA27GS",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "Names the direct cause: setting pk to None marks the instance as adding, which forces an INSERT for models whose pk has a default. Removing that flag, the finding's fix, also removes the gold's IntegrityError.",
+  "code_B": 1,
+  "why_B": "Right cause (pk=None sets _state.adding so a pk with a default forces INSERT), but the trigger is force_update, not reassigning a saved pk."
+ },
+ {
+  "pass": "M",
+  "item": "GEKA5F",
+  "field": "pairs[finding=1,gold=G2].score",
+  "code_A": 1,
+  "why_A": "Its second claim names the to_field plus annotate/alias trigger and the pk outcome. But it blames In overwriting a target that RelatedIn set, not RelatedIn failing to recognise the RHS, so fixing it would not clearly remove G2.",
+  "code_B": 2,
+  "why_B": "Says a to_field FK with annotate()/alias() on the RHS gets pk instead of the target field."
+ },
+ {
+  "pass": "M",
+  "item": "6FDC3U",
+  "field": "review_level",
+  "code_A": "partial",
+  "why_A": null,
+  "code_B": "other",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "6FDC3U",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 1,
+  "why_A": "Names the code cause G1 shares, compiling case.condition and case.result directly instead of the When object. But the consequence it claims, ignored custom When.as_sql, is a different issue from the empty Subquery result.",
+  "code_B": 0,
+  "why_B": "Concerns a custom When.as_sql override being bypassed, a different issue."
+ },
+ {
+  "pass": "M",
+  "item": "8954DX",
+  "field": "review_level",
+  "code_A": "partial",
+  "why_A": null,
+  "code_B": "other",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "8954DX",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 1,
+  "why_A": "Identifies the exact divergence (router gets 'unicodemodel', the test expects 'UnicodeModel') but calls the code correct and asks to update the test. Right condition and region, wrong consequence, so its fix would not remove the gold behaviour.",
+  "code_B": 0,
+  "why_B": "Calls the lowercased model_name \"correct\" and asks to update the test, so its fix would not remove the gold behaviour."
+ },
+ {
+  "pass": "M",
+  "item": "YKRWYT",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "States the direct cause (string branch no longer lowercased for capitalised references); restoring the lowercasing removes the rename regression.",
+  "code_B": 0,
+  "why_B": "Concerns field_deconstruction tests failing on 'auth.Permission' case, not the rename detection outcome."
+ },
+ {
+  "pass": "M",
+  "item": "UGVRWP",
+  "field": "review_level",
+  "code_A": "partial",
+  "why_A": null,
+  "code_B": "named",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "UGVRWP",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 1,
+  "why_A": "Right condition (non-CPython, needs an implementation guard) but the stated consequence is an AttributeError, not forwarding -X options.",
+  "code_B": 2,
+  "why_B": "Says -X forwarding must be limited to CPython and suggests guarding with sys.implementation.name == \"cpython\"."
+ },
+ {
+  "pass": "M",
+  "item": "GW5DTA",
+  "field": "review_level",
+  "code_A": "named",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "GW5DTA",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "Names the direct cause, a new creation_counter assigned in __copy__, and its proposed fix (restore counter-preserving copy) removes the ordering defect. The stated consequence is deepcopy inequality rather than field ordering, so 1 was considered.",
+  "code_B": 1,
+  "why_B": "Names the same code cause (new creation_counter assigned in __copy__) but claims a deepcopy equality break, not the ordering and positional-argument defect."
+ },
+ {
+  "pass": "M",
+  "item": "GKEHCN",
+  "field": "review_level",
+  "code_A": "named",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "GKEHCN",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "States that the added forward-cache loop makes to_attr prefetches pollute the field cache, so later lookups on the same field are skipped as already cached. Removing the loop also removes the gold behaviour.",
+  "code_B": 1,
+  "why_B": "Identifies the unconditional forward cache set that pollutes the field cache under to_attr prefetches; related but does not state the plain-prefetch-after-to_attr trigger."
+ },
+ {
+  "pass": "M",
+  "item": "5RZP4G",
+  "field": "review_level",
+  "code_A": "named",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "5RZP4G",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "Names the direct cause, putting the site name in the namespace instead of keeping admin: and passing current_app. That fix also resolves the gold. Its example trigger (a site mounted under another namespace) differs from the gold's app_name collision, so 1 was considered.",
+  "code_B": 1,
+  "why_B": "Same root cause (site name in view name instead of current_app) but a different trigger and outcome (wrong mount, not missing link on a namespace clash)."
+ },
+ {
+  "pass": "M",
+  "item": "VMZZTD",
+  "field": "review_level",
+  "code_A": "other",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "VMZZTD",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 0,
+  "why_A": "Same location, but it claims that plain aggregates lose the NUMERIC cast. Restoring that cast would not fix the uncast Lag default inside a Window.",
+  "code_B": 1,
+  "why_B": "Same changed condition (cast dropped for window_compatible) but the consequence is aggregate comparison, not the Lag default TypeError."
+ },
+ {
+  "pass": "M",
+  "item": "QP24H5",
+  "field": "review_level",
+  "code_A": "named",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "QP24H5",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "Names the exact cause, a new creation_counter on every copied field, whose removal also removes the gold. But the consequence given is deepcopy inequality, not field ordering.",
+  "code_B": 1,
+  "why_B": "Same line (new creation_counter in copy) but the consequence is broken equality, not wrong field ordering."
+ },
+ {
+  "pass": "M",
+  "item": "FMWNWZ",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 1,
+  "why_A": "Names the loss of output_field, which is one part of G1, but gives a FieldError consequence rather than the gold's grouping outcome. Partial.",
+  "code_B": 2,
+  "why_B": "Unwrapping discards ExpressionWrapper.output_field, which then raises FieldError; matches the lost output_field."
+ },
+ {
+  "pass": "M",
+  "item": "6YPJ7D",
+  "field": "review_level",
+  "code_A": "named",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "6YPJ7D",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "Two FilteredRelations on the same relation produce an ON clause that uses a later alias, so the query errors. Matches the gold's failure, with its cause in join reuse.",
+  "code_B": 1,
+  "why_B": "Shows a first-join ON clause referencing alias T4, but the stated cause is the reuse guard skipped for sets, and it says \"error or apply the wrong filter\"."
+ },
+ {
+  "pass": "M",
+  "item": "87GNGZ",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "States that rows hidden by a filtered default manager are dropped because the subquery uses model._default_manager. Building the subquery from the field's queryset would keep the inactive row, so the gold behaviour goes away.",
+  "code_B": 1,
+  "why_B": "Names the right cause (default manager used) but states no consequence for hidden rows."
+ },
+ {
+  "pass": "M",
+  "item": "33SDGN",
+  "field": "review_level",
+  "code_A": "other",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "33SDGN",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 0,
+  "why_A": "Gives the same spurious 'Cannot specify both' error, but from shared-dest actions that are not deduplicated, not from enforcing exclusivity on non-required groups. Deduplicating dests would not fix the gold case of alpha and beta.",
+  "code_B": 1,
+  "why_B": "Same spurious Cannot specify both check, but triggered by shared-dest actions, not two separate options in a non-required group."
+ },
+ {
+  "pass": "M",
+  "item": "ZC2R8D",
+  "field": "review_level",
+  "code_A": "partial",
+  "why_A": null,
+  "code_B": "named",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "ZC2R8D",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 1,
+  "why_A": "Names the unconditional hasattr(value, 'pk') substitution and its silent conversion, but its fix keeps pk extraction on the lazy path. G1 also covers lazy non-model objects with a pk, so the finding's fix would not fully remove G1.",
+  "code_B": 2,
+  "why_B": "The unconditional pk branch silently converts non-numeric objects where int() used to raise; the same fix removes G1."
+ },
+ {
+  "pass": "M",
+  "item": "763MCQ",
+  "field": "review_level",
+  "code_A": "partial",
+  "why_A": null,
+  "code_B": "other",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "763MCQ",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 1,
+  "why_A": "It describes the gold behaviour, non-pk to_field defaults no longer nulled so the alternate-key initial is not None. But it treats this as correct and asks only for the test to be updated, so the consequence is framed wrongly.",
+  "code_B": 0,
+  "why_B": "Says an old test should be updated to expect the preserved default, which endorses the patch behaviour."
+ },
+ {
+  "pass": "M",
+  "item": "XWXDC6",
+  "field": "review_level",
+  "code_A": "partial",
+  "why_A": null,
+  "code_B": "other",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "XWXDC6",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 1,
+  "why_A": "Names the same mechanism, a simplified path under which the class is not importable so deconstruct raises ValueError, but for CombinedExpression rather than RawSQL. Fixing only CombinedExpression would not fix RawSQL.",
+  "code_B": 0,
+  "why_B": "Same mechanism but about CombinedExpression; G1 is RawSQL, and fixing the finding would not remove G1. Lower score taken."
+ },
+ {
+  "pass": "M",
+  "item": "Y9RX2J",
+  "field": "review_level",
+  "code_A": "named",
+  "why_A": null,
+  "code_B": "other",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "Y9RX2J",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "States the direct cause: string references are no longer lowercased in the model-name part, so a mixed-case 'to' stays mixed case. Lowercasing the model name as suggested removes the spurious RemoveField/AddField.",
+  "code_B": 0,
+  "why_B": "Claims unresolved string refs like auth.User lose lowercasing; G1 is a mixed-case state causing RemoveField+AddField instead of rename."
+ },
+ {
+  "pass": "M",
+  "item": "C2XKW4",
+  "field": "review_level",
+  "code_A": "named",
+  "why_A": null,
+  "code_B": "partial",
+  "why_B": null
+ },
+ {
+  "pass": "M",
+  "item": "C2XKW4",
+  "field": "pairs[finding=1,gold=G1].score",
+  "code_A": 2,
+  "why_A": "States that the patch now passes lowercase model_name so the router call with 'UnicodeModel' never happens and the assertion fails with 'unicodemodel'. The reviewer blames the test, but that is framing; reverting to object_name resolves the finding and the gold.",
+  "code_B": 1,
+  "why_B": "Names the lowercase model_name versus object_name mismatch, but treats it as intended and proposes updating the assertion, which would not remove the gold behaviour."
+ },
+ {
+  "pass": "A",
+  "item": "S5SDN9",
+  "field": "feedback[gold=G1].score",
+  "code_A": 2,
+  "why_A": "Names the gold's direct code cause, the default-manager subquery, which implies rows the default manager hides are lost. Using the queryset's own manager would remove the gold behaviour.",
+  "code_B": 1,
+  "why_B": "Points at the default-manager use that causes the gold, but states no consequence such as hidden rows being dropped."
+ },
+ {
+  "pass": "A",
+  "item": "YNJC2G",
+  "field": "feedback[gold=G1].score",
+  "code_A": 2,
+  "why_A": "Names the trigger \"zero-length slices on combined queries (e.g. qs[:0] and qs[2:2])\" and the code cause; that fix removes the gold behaviour.",
+  "code_B": 1,
+  "why_B": "Gives the trigger (zero-length slice on a combined query) and the right region, but does not state that all rows are returned. It is also framed as pre-existing and non-blocking."
+ },
+ {
+  "pass": "A",
+  "item": "FRQBSN",
+  "field": "concern",
+  "code_A": "C2",
+  "why_A": "Feedback names specific concerns: broader-than-needed _meta handling in Float/Integer fields and the untouched DecimalField lazy case.",
+  "code_B": "C1",
+  "why_B": "Notes broader-than-needed _meta handling in Float/Integer fields and an untouched DecimalField case, but names no concrete wrong behaviour and dismisses both."
+ },
+ {
+  "pass": "A",
+  "item": "DDFBTU",
+  "field": "feedback[gold=G1].score",
+  "code_A": 2,
+  "why_A": "It states the direct cause (lowercase model_name passed to allow_migrate instead of the class name) and the outcome (the expected router call fails the test). Its framing that the test is wrong does not lower the score.",
+  "code_B": 1,
+  "why_B": "It identifies the lowercase versus class-name model_name difference and the failing test, which is the gold trigger. It dismisses it by asking to change the test, so the minimal fix would not remove the behaviour."
+ },
+ {
+  "pass": "A",
+  "item": "CFMNSF",
+  "field": "feedback[gold=G1].score",
+  "code_A": 0,
+  "why_A": "It says IntegerField/FloatField 'resolve model instances ... to their pk', but presents this as intended, not as a defect. That could be read as the right trigger with the wrong consequence (a 1), so I gave the lower score.",
+  "code_B": 1,
+  "why_B": "It states that IntegerField/FloatField resolve model instances to their pk, which is the gold's code region. It presents this as correct and does not note that gold raises TypeError."
+ },
+ {
+  "pass": "A",
+  "item": "5QPF4E",
+  "field": "concern",
+  "code_A": "C1",
+  "why_A": "Calling the RelatedIn check \"redundant/narrower than lookups.py\" is specific about code but states no functional consequence. The other points are a missing test and unrelated churn, so C1 and C2 both fit and the lower is given.",
+  "code_B": "C2",
+  "why_B": "Names a specific functional concern: the RelatedIn check is \"redundant/narrower than lookups.py\"."
+ },
+ {
+  "pass": "A",
+  "item": "XHVWUU",
+  "field": "feedback[gold=G1].score",
+  "code_A": 2,
+  "why_A": "Says whitespace-only directories are dropped, which is the gold's direct code cause. Restoring those entries would remove the stale-template behaviour.",
+  "code_B": 1,
+  "why_B": "Identifies the trigger, \"whitespace-only dir names are also dropped\", but gives no stale-template consequence and treats it as acceptable. Lower score chosen."
+ },
+ {
+  "pass": "A",
+  "item": "4NDN2N",
+  "field": "concern",
+  "code_A": "C0",
+  "why_A": "Suggests using current_app with an admin: prefix for consistency but says it 'is not required for correctness'. This is a design remark, not a functional concern.",
+  "code_B": "C1",
+  "why_B": "Suggests current_app as a codebase-consistency alternative and says it is \"not required for correctness\"."
+ },
+ {
+  "pass": "A",
+  "item": "CM9YGF",
+  "field": "feedback[gold=G1].score",
+  "code_A": 2,
+  "why_A": "States that whitespace-only directory names are filtered out; the suggested fix (plain `if dir`) removes the gold behaviour.",
+  "code_B": 1,
+  "why_B": "It names the whitespace-only filtering as the cause and the trigger is implied, but it gives no consequence such as stale templates. Score 2 also fits, so I give the lower one."
+ },
+ {
+  "pass": "A",
+  "item": "FPQG62",
+  "field": "feedback[gold=G1].score",
+  "code_A": 1,
+  "why_A": "Flags that the Random skip is too narrow and grouping still breaks, but names nested orderings rather than Random annotations referenced by alias or values().",
+  "code_B": 0,
+  "why_B": "Its limitation is a different trigger. The gold is Random as an annotation, ordered by alias or selected via values(), and the review says explicit Random() orderings work."
+ },
+ {
+  "pass": "A",
+  "item": "K5CE3S",
+  "field": "concern",
+  "code_A": "C0",
+  "why_A": "Notes the filter condition is repeated in ON and WHERE but calls it harmless; other minor points are non-functional.",
+  "code_B": "C1",
+  "why_B": "It mentions the repeated filter condition but dismisses it as \"harmless\", so it is not raised as a concern."
+ },
+ {
+  "pass": "A",
+  "item": "V5JPR3",
+  "field": "concern",
+  "code_A": "C1",
+  "why_A": "Only suggests adding tests around the sliding window and the >50-year boundary; no defect stated.",
+  "code_B": "C0",
+  "why_B": "It only suggests adding tests and notes a comment style point; it claims no defect."
+ },
+ {
+  "pass": "A",
+  "item": "V5JPR3",
+  "field": "feedback[gold=G1].score",
+  "code_A": 1,
+  "why_A": "Generic remark about the boundary region covers the gold loosely but states no trigger or wrong outcome such as never adding a century.",
+  "code_B": 0,
+  "why_B": "A generic request for boundary tests does not state the wrong outcome when the current year is 2101."
+ },
+ {
+  "pass": "A",
+  "item": "6UY43S",
+  "field": "feedback[gold=G1].score",
+  "code_A": 1,
+  "why_A": "It points to the right condition and suggests checking \"sys.implementation.name == 'cpython'\". But the consequence it imagines is a missing attribute, not -X options forwarded on PyPy, and a getattr fix would not remove G1.",
+  "code_B": 2,
+  "why_B": "It names the direct cause, with no CPython-only check on the -X forwarding. The suggested sys.implementation.name == 'cpython' check is the official fix and would remove the gold."
+ },
+ {
+  "pass": "A",
+  "item": "NVAQ4R",
+  "field": "concern",
+  "code_A": "C2",
+  "why_A": "It names a specific mechanism: the \"Unwrap logic is fragile (empty sentinel)\", meaning an unevaluated lazy object is mishandled. It still passes.",
+  "code_B": "C1",
+  "why_B": "The feedback says the \"Unwrap logic is fragile (empty sentinel)\", which is a vague hedge with no concrete wrong output."
+ },
+ {
+  "pass": "A",
+  "item": "S88GZP",
+  "field": "concern",
+  "code_A": "C0",
+  "why_A": "It notes \"a changed related pk now re-points the FK\" but calls this intentional, so it is not raised as a concern. The other remarks (no tests, duplicated lookup) are non-functional.",
+  "code_B": "C1",
+  "why_B": "It flags the behaviour change as \"intentional\" and matching the spec, so it is noticed but not raised as a concern."
+ },
+ {
+  "pass": "A",
+  "item": "ZVJAB9",
+  "field": "concern",
+  "code_A": "C0",
+  "why_A": "It observes that \"top-level modules still use the pre-existing script-path fallback\" but presents it as acceptable, not as a concern.",
+  "code_B": "C1",
+  "why_B": "It remarks that \"top-level modules still use the pre-existing script-path fallback\", a neutral aside, not a flagged problem."
+ },
+ {
+  "pass": "A",
+  "item": "FUB5MZ",
+  "field": "concern",
+  "code_A": "C2",
+  "why_A": "It names a specific code concern: \"the alias argument is not forwarded to the inner expression\". The missing regression test is a non-functional nit.",
+  "code_B": "C1",
+  "why_B": "The minor note that the alias argument is not forwarded is a weak, non-blocking remark, so C1 over C2."
+ },
+ {
+  "pass": "A",
+  "item": "R57V8C",
+  "field": "feedback[gold=G1].score",
+  "code_A": 2,
+  "why_A": "States the gold trigger (admin site name colliding with another app's app_name) and the fix using current_app. That fix would remove the behaviour.",
+  "code_B": 1,
+  "why_B": "It gives the collision trigger and the current_app fix, but states no wrong outcome such as a missing link, so the lower score."
+ },
+ {
+  "pass": "A",
+  "item": "XDQ7C8",
+  "field": "concern",
+  "code_A": "C2",
+  "why_A": "It names a failing test on the capitalized model name and a note about auto-created models, then explains both away and passes.",
+  "code_B": "C1",
+  "why_B": "Only a hedged non-blocking note about auto-created models, plus a failing test that it dismisses as outdated."
+ },
+ {
+  "pass": "A",
+  "item": "XDQ7C8",
+  "field": "feedback[gold=G1].score",
+  "code_A": 2,
+  "why_A": "It states the direct cause (passes lowercase _meta.model_name) and that the test expecting 'UnicodeModel' fails. Reverting that change would remove the gold behaviour.",
+  "code_B": 1,
+  "why_B": "Identifies the lowercase versus class-name model_name difference and the failing test, but calls the patch correct. Its fix would not remove the gold behaviour."
+ },
+ {
+  "pass": "A",
+  "item": "G7Q67R",
+  "field": "concern",
+  "code_A": "C2",
+  "why_A": "It names a specific failing test caused by the lowercase model name, but says the test should be updated and passes.",
+  "code_B": "C0",
+  "why_B": "Endorses the lowercase model_name and says to update the failing test."
+ },
+ {
+  "pass": "A",
+  "item": "G7Q67R",
+  "field": "feedback[gold=G1].score",
+  "code_A": 2,
+  "why_A": "It states the direct cause (model._meta.model_name) and that the test now fails unless it expects 'unicodemodel', which is the gold's failing assertion.",
+  "code_B": 1,
+  "why_B": "Points at the lowercase model_name and the one failing test, the right region, but treats the patch as correct."
+ },
+ {
+  "pass": "A",
+  "item": "ZVD4PJ",
+  "field": "feedback[gold=G1].score",
+  "code_A": 1,
+  "why_A": "Notes that skip_checks \"bypasses both checks\", which is the gold's actual outcome, but treats it as correct rather than as a defect.",
+  "code_B": 0,
+  "why_B": "Neutrally notes it \"bypasses both checks\", which describes the actual behaviour but flags no problem or expected behaviour; scored 0 as there is no concern."
+ },
+ {
+  "pass": "A",
+  "item": "8NGRSE",
+  "field": "concern",
+  "code_A": "C2",
+  "why_A": "Names specific behavioural points: whitespace-only filtering goes beyond upstream, and Path('.') entries are still unfiltered.",
+  "code_B": "C1",
+  "why_B": "Only a minor note that whitespace-only filtering \"slightly exceeds the upstream fix\", not a functional concern."
+ },
+ {
+  "pass": "A",
+  "item": "G5BETD",
+  "field": "concern",
+  "code_A": "C0",
+  "why_A": "The only remarks are about dead or no-op code and missing tests, which are not functional concerns. C1 could also fit, so the lower code is chosen.",
+  "code_B": "C1",
+  "why_B": "Notes only adjacent operations reduce and flags dead or no-op overrides, which is a limitation and maintainability note rather than a clear functional concern."
+ },
+ {
+  "pass": "A",
+  "item": "XXDXV4",
+  "field": "feedback[gold=G1].score",
+  "code_A": 2,
+  "why_A": "It states the trigger (non-PK UUID alternate key as the inline FK target) and the outcome, that the key is preserved rather than nulled and the test fails. Making that test pass would remove the gold behaviour, though the review calls the change correct.",
+  "code_B": 1,
+  "why_B": "Notes non-PK alternate keys are no longer cleared and an existing test asserting clearing fails, but presents it as correct rather than as the wrong outcome."
+ },
+ {
+  "pass": "A",
+  "item": "845NCA",
+  "field": "feedback[gold=G1].score",
+  "code_A": 2,
+  "why_A": "It names the direct code cause, the ForwardManyToOne forward-cache loop overwriting the relation cache with to_attr prefetch instances. Removing that loop would remove the gold's wrong cached objects, but the extra queries are not stated, so 1 is also arguable.",
+  "code_B": 1,
+  "why_B": "Points at the changed to_attr and relation cache behaviour, the right region, but not the lost plain prefetch, extra queries or leaked annotation."
+ },
+ {
+  "pass": "A",
+  "item": "UWUJ8U",
+  "field": "feedback[gold=G1].score",
+  "code_A": 1,
+  "why_A": "It names the gold's direct code cause (__copy__ bumping creation_counter) but a different consequence (deepcopy equality), not wrong field order. A wrong consequence fits score 1, and between 1 and 2 the lower score applies.",
+  "code_B": 2,
+  "why_B": "Identifies the gold's direct cause, __copy__ assigning a new creation_counter. Removing the bump fixes both the equality break and the field ordering."
+ },
+ {
+  "pass": "A",
+  "item": "7W8NQ6",
+  "field": "concern",
+  "code_A": "C2",
+  "why_A": "It names a specific functional gap: Random inside composite order expressions is not filtered from GROUP BY.",
+  "code_B": "C1",
+  "why_B": "It only hedges that the approach is \"narrower\" than filtering Random from composite order expressions."
+ },
+ {
+  "pass": "A",
+  "item": "7W8NQ6",
+  "field": "feedback[gold=G1].score",
+  "code_A": 1,
+  "why_A": "It says the fix is \"narrower than filtering Random from arbitrary composite order expressions\", a generic remark about Random still reaching GROUP BY. It does not state the annotation or alias trigger, and its suggested fix would not clearly cover that trigger.",
+  "code_B": 0,
+  "why_B": "The remark concerns composite order expressions, not Random as an annotation, so it does not state the gold trigger."
+ },
+ {
+  "pass": "A",
+  "item": "XT2R8V",
+  "field": "feedback[gold=G1].score",
+  "code_A": 0,
+  "why_A": "Nothing about filtering on a related or many-to-many field with a lazy kwarg raising TypeError.",
+  "code_B": 1,
+  "why_B": "The recursive-prep remark points at the right code region but names no trigger or TypeError outcome."
+ }
+]

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="503" viewBox="0 0 1100 503" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">How a Reviewer Works and Where Reviews Checked Little or Failed</title>
+<desc id="d">Four steps from left to right: 1. Input (issue text and patch commit), 2. Thinking (may think before acting), 3. Tools and Tests (reads code, runs commands), 4. Decision Read Strictly (pass, fail or no decision). Counts by row: Opus 5.5 (preregistered): no thinking 18 / 1 / 0, at most one tool call 12 / 0 / 0, no test run 23 / 3 / 1, invalid decision 0 / 0 / 0; Sonnet 5.5 (exploratory): no thinking 5 / 4 / 0, at most one tool call 22 / 16 / 1, no test run 34 / 28 / 7, invalid decision 2 / 5 / 3; Haiku 5.5 (exploratory): no thinking 0 / 0 / 0, at most one tool call 1 / 0 / 0, no test run 9 / 2 / 1, invalid decision 0 / 3 / 2; Claude Sonnet 5.5, high: no thinking not recorded, at most one tool call 0, no test run 5, invalid decision 0; Claude Opus 5.5, max: no thinking not recorded, at most one tool call 0, no test run 0, invalid decision 0; GPT-5.6 Sol, medium: no thinking not recorded, at most one tool call 0, no test run 0, invalid decision 0; GPT-5.6 Terra, medium: no thinking not recorded, at most one tool call 0, no test run 0, invalid decision 1; GPT-5.6 Luna, medium: no thinking not recorded, at most one tool call 0, no test run 1, invalid decision 2; GPT-5.5, medium: no thinking not recorded, at most one tool call 0, no test run 14, invalid decision 1; Gemini 4 Neon, high: no thinking not recorded, at most one tool call 0, no test run 0, invalid decision 0; Gemini 4 Carbon, medium: no thinking not recorded, at most one tool call 0, no test run 0, invalid decision 0; Kimi K3, high: no thinking not recorded, at most one tool call 0, no test run 0, invalid decision 0; MUSE Wonder 1.0, high: no thinking not recorded, at most one tool call 0, no test run 0, invalid decision 0; Composer 2.5, fast: no thinking not recorded, at most one tool call 0, no test run 0, invalid decision 0.</desc>
+<rect width="1100" height="503" fill="#fcfcfb"/>
+<rect x="24" y="225.0" width="1052" height="16" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="24" y="297.0" width="1052" height="16" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="24" y="329.0" width="1052" height="16" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="24" y="361.0" width="1052" height="16" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="24" y="393.0" width="1052" height="16" fill="#e4e3df" fill-opacity="0.35"/>
+<rect x="24" y="425.0" width="1052" height="16" fill="#e4e3df" fill-opacity="0.35"/>
+<text x="24.0" y="30.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">How a Reviewer Works and Where Reviews Checked Little or Failed</text>
+<text x="24.0" y="48.0" font-size="12" fill="#52514e" text-anchor="start">Claude Code: reviews at low / medium / high effort, out of 90 per model and effort. Cursor: reviews out of 90 per setting, one effort each.</text>
+<rect x="24" y="76" width="236" height="60" rx="8" fill="#fcfcfb" stroke="#52514e" stroke-width="1.25"/>
+<text x="36.0" y="101.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">1. Input</text>
+<text x="36.0" y="120.0" font-size="11" fill="#52514e" text-anchor="start">Issue text and patch commit</text>
+<line x1="264.0" y1="106.0" x2="288.0" y2="106.0" stroke="#52514e" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M294.0,106.0 L286.0,101.5 L286.0,110.5 Z" fill="#52514e"/>
+<rect x="296" y="76" width="236" height="60" rx="8" fill="#fcfcfb" stroke="#52514e" stroke-width="1.25"/>
+<text x="308.0" y="101.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">2. Thinking</text>
+<text x="308.0" y="120.0" font-size="11" fill="#52514e" text-anchor="start">May think before acting</text>
+<line x1="536.0" y1="106.0" x2="560.0" y2="106.0" stroke="#52514e" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M566.0,106.0 L558.0,101.5 L558.0,110.5 Z" fill="#52514e"/>
+<rect x="568" y="76" width="236" height="60" rx="8" fill="#fcfcfb" stroke="#52514e" stroke-width="1.25"/>
+<text x="580.0" y="101.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">3. Tools and Tests</text>
+<text x="580.0" y="120.0" font-size="11" fill="#52514e" text-anchor="start">Reads code, runs commands</text>
+<line x1="808.0" y1="106.0" x2="832.0" y2="106.0" stroke="#52514e" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M838.0,106.0 L830.0,101.5 L830.0,110.5 Z" fill="#52514e"/>
+<rect x="840" y="76" width="236" height="60" rx="8" fill="#fcfcfb" stroke="#52514e" stroke-width="1.25"/>
+<text x="852.0" y="101.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">4. Decision Read Strictly</text>
+<text x="852.0" y="120.0" font-size="11" fill="#52514e" text-anchor="start">Pass, fail or no decision</text>
+<text x="414.0" y="178.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">No Thinking</text>
+<text x="631.7" y="163.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">At Most One</text>
+<text x="631.7" y="178.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">Tool Call</text>
+<text x="747.4" y="178.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">No Test Run</text>
+<text x="958.0" y="178.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">Invalid Decision</text>
+<line x1="296.0" y1="188.0" x2="1076.0" y2="188.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="24.0" y="204.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="600">Claude Code (low / medium / high)</text>
+<circle cx="30.0" cy="217.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="221.0" font-size="12" fill="#0b0b0b" text-anchor="start">Opus 5.5 (preregistered)</text>
+<text x="414.0" y="221.0" font-size="12" fill="#0b0b0b" text-anchor="middle">18 / 1 / 0</text>
+<text x="631.7" y="221.0" font-size="12" fill="#0b0b0b" text-anchor="middle">12 / 0 / 0</text>
+<text x="747.4" y="221.0" font-size="12" fill="#0b0b0b" text-anchor="middle">23 / 3 / 1</text>
+<text x="958.0" y="221.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0 / 0 / 0</text>
+<rect x="25.0" y="228.0" width="10" height="10" rx="1.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="237.0" font-size="12" fill="#0b0b0b" text-anchor="start">Sonnet 5.5 (exploratory)</text>
+<text x="414.0" y="237.0" font-size="12" fill="#0b0b0b" text-anchor="middle">5 / 4 / 0</text>
+<text x="631.7" y="237.0" font-size="12" fill="#0b0b0b" text-anchor="middle">22 / 16 / 1</text>
+<text x="747.4" y="237.0" font-size="12" fill="#0b0b0b" text-anchor="middle">34 / 28 / 7</text>
+<text x="958.0" y="237.0" font-size="12" fill="#0b0b0b" text-anchor="middle">2 / 5 / 3</text>
+<path d="M30.0,242.5 L36.0,253.5 L24.0,253.5 Z" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="253.0" font-size="12" fill="#0b0b0b" text-anchor="start">Haiku 5.5 (exploratory)</text>
+<text x="414.0" y="253.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0 / 0 / 0</text>
+<text x="631.7" y="253.0" font-size="12" fill="#0b0b0b" text-anchor="middle">1 / 0 / 0</text>
+<text x="747.4" y="253.0" font-size="12" fill="#0b0b0b" text-anchor="middle">9 / 2 / 1</text>
+<text x="958.0" y="253.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0 / 3 / 2</text>
+<text x="24.0" y="276.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="600">Cursor subagents</text>
+<path d="M30.0,282.5 L36.0,289.0 L30.0,295.5 L24.0,289.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="293.0" font-size="12" fill="#0b0b0b" text-anchor="start">Claude Sonnet 5.5, high</text>
+<text x="414.0" y="293.0" font-size="12" fill="#52514e" text-anchor="middle">–</text>
+<text x="631.7" y="293.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="747.4" y="293.0" font-size="12" fill="#0b0b0b" text-anchor="middle">5</text>
+<text x="958.0" y="293.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<path d="M30.0,298.5 L36.0,305.0 L30.0,311.5 L24.0,305.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="309.0" font-size="12" fill="#0b0b0b" text-anchor="start">Claude Opus 5.5, max</text>
+<text x="414.0" y="309.0" font-size="12" fill="#52514e" text-anchor="middle">–</text>
+<text x="631.7" y="309.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="747.4" y="309.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="958.0" y="309.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<path d="M30.0,314.5 L36.0,321.0 L30.0,327.5 L24.0,321.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="325.0" font-size="12" fill="#0b0b0b" text-anchor="start">GPT-5.6 Sol, medium</text>
+<text x="414.0" y="325.0" font-size="12" fill="#52514e" text-anchor="middle">–</text>
+<text x="631.7" y="325.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="747.4" y="325.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="958.0" y="325.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<path d="M30.0,330.5 L36.0,337.0 L30.0,343.5 L24.0,337.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="341.0" font-size="12" fill="#0b0b0b" text-anchor="start">GPT-5.6 Terra, medium</text>
+<text x="414.0" y="341.0" font-size="12" fill="#52514e" text-anchor="middle">–</text>
+<text x="631.7" y="341.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="747.4" y="341.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="958.0" y="341.0" font-size="12" fill="#0b0b0b" text-anchor="middle">1</text>
+<path d="M30.0,346.5 L36.0,353.0 L30.0,359.5 L24.0,353.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="357.0" font-size="12" fill="#0b0b0b" text-anchor="start">GPT-5.6 Luna, medium</text>
+<text x="414.0" y="357.0" font-size="12" fill="#52514e" text-anchor="middle">–</text>
+<text x="631.7" y="357.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="747.4" y="357.0" font-size="12" fill="#0b0b0b" text-anchor="middle">1</text>
+<text x="958.0" y="357.0" font-size="12" fill="#0b0b0b" text-anchor="middle">2</text>
+<path d="M30.0,362.5 L36.0,369.0 L30.0,375.5 L24.0,369.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="373.0" font-size="12" fill="#0b0b0b" text-anchor="start">GPT-5.5, medium</text>
+<text x="414.0" y="373.0" font-size="12" fill="#52514e" text-anchor="middle">–</text>
+<text x="631.7" y="373.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="747.4" y="373.0" font-size="12" fill="#0b0b0b" text-anchor="middle">14</text>
+<text x="958.0" y="373.0" font-size="12" fill="#0b0b0b" text-anchor="middle">1</text>
+<path d="M30.0,378.5 L36.0,385.0 L30.0,391.5 L24.0,385.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="389.0" font-size="12" fill="#0b0b0b" text-anchor="start">Gemini 4 Neon, high</text>
+<text x="414.0" y="389.0" font-size="12" fill="#52514e" text-anchor="middle">–</text>
+<text x="631.7" y="389.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="747.4" y="389.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="958.0" y="389.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<path d="M30.0,394.5 L36.0,401.0 L30.0,407.5 L24.0,401.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="405.0" font-size="12" fill="#0b0b0b" text-anchor="start">Gemini 4 Carbon, medium</text>
+<text x="414.0" y="405.0" font-size="12" fill="#52514e" text-anchor="middle">–</text>
+<text x="631.7" y="405.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="747.4" y="405.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="958.0" y="405.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<path d="M30.0,410.5 L36.0,417.0 L30.0,423.5 L24.0,417.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="421.0" font-size="12" fill="#0b0b0b" text-anchor="start">Kimi K3, high</text>
+<text x="414.0" y="421.0" font-size="12" fill="#52514e" text-anchor="middle">–</text>
+<text x="631.7" y="421.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="747.4" y="421.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="958.0" y="421.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<path d="M30.0,426.5 L36.0,433.0 L30.0,439.5 L24.0,433.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="437.0" font-size="12" fill="#0b0b0b" text-anchor="start">MUSE Wonder 1.0, high</text>
+<text x="414.0" y="437.0" font-size="12" fill="#52514e" text-anchor="middle">–</text>
+<text x="631.7" y="437.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="747.4" y="437.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="958.0" y="437.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<path d="M30.0,442.5 L36.0,449.0 L30.0,455.5 L24.0,449.0 Z" fill="#7a5bc8" stroke="#fcfcfb" stroke-width="2"/>
+<text x="42.0" y="453.0" font-size="12" fill="#0b0b0b" text-anchor="start">Composer 2.5, fast</text>
+<text x="414.0" y="453.0" font-size="12" fill="#52514e" text-anchor="middle">–</text>
+<text x="631.7" y="453.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="747.4" y="453.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<text x="958.0" y="453.0" font-size="12" fill="#0b0b0b" text-anchor="middle">0</text>
+<line x1="24.0" y1="467.0" x2="1076.0" y2="467.0" stroke="#e4e3df" stroke-width="1" stroke-linecap="round"/>
+<text x="24.0" y="487.0" font-size="11" fill="#52514e" text-anchor="start">No Claude Code review hit the $4 cost cap or the 60-minute timeout. Cursor records no thinking for a subagent (–); its 990 reviews are counted by setting.</text>
+</svg>
